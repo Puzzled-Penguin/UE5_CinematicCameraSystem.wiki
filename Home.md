@@ -1,1 +1,2 @@
-Welcome to the UE5_CinematicCameraSystem wiki!
+This Plugin is intended to provide quick-to-setup lightweight Camera and Cinematics, useful for prototyping.
+
